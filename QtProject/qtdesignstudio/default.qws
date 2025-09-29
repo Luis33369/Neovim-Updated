@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE QtCreatorSession>
+<!-- Written by QtDesignStudio 4.2.0, 2025-09-22T20:54:12. -->
+<qtcreator>
+ <data>
+  <variable>CascadeSetActive</variable>
+  <value type="bool">false</value>
+ </data>
+ <data>
+  <variable>Color</variable>
+  <value type="QString">#666666</value>
+ </data>
+ <data>
+  <variable>EditorSettings</variable>
+  <value type="QByteArray">AAAAD0VkaXRvck1hbmFnZXJWNQAAAAEAAABYAC8AVQBzAGUAcgBzAC8AbAB1AGkAcwBkAGEAcgBpAG8ALwBEAG8AYwB1AG0AZQBuAHQAcwAvAE0AQQBUAEwAQQBCAC8AQQBjAHUAcwB0AGkAYwBhAC4AbQAAAAwAAAAAIAAAAAIAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAcAAAAAQAAAFgALwBVAHMAZQByAHMALwBsAHUAaQBzAGQAYQByAGkAbwAvAEQAbwBjAHUAbQBlAG4AdABzAC8ATQBBAFQATABBAEIALwBBAGMAdQBzAHQAaQBjAGEALgBtAAAAFABBAGMAdQBzAHQAaQBjAGEALgBtAAAAFENvcmUuUGxhaW5UZXh0RWRpdG9yAAAAAL0AAAANY3VycmVudGVkaXRvcgAAAFgALwBVAHMAZQByAHMALwBsAHUAaQBzAGQAYQByAGkAbwAvAEQAbwBjAHUAbQBlAG4AdABzAC8ATQBBAFQATABBAEIALwBBAGMAdQBzAHQAaQBjAGEALgBtAAAAKABDAG8AcgBlAC4AUABsAGEAaQBuAFQAZQB4AHQARQBkAGkAdABvAHIAAAAgAAAAAgAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAABwAAAAA</value>
+ </data>
+ <data>
+  <variable>ProjectDependencies</variable>
+  <valuemap type="QVariantMap"/>
+ </data>
+ <data>
+  <variable>ProjectList</variable>
+  <valuelist type="QVariantList"/>
+ </data>
+ <data>
+  <variable>value-ActiveMode</variable>
+  <value type="QString">Help</value>
+ </data>
+ <data>
+  <variable>value-Breakpoints</variable>
+  <valuelist type="QVariantList"/>
+ </data>
+ <data>
+  <variable>value-ProjectTree.ExpandData</variable>
+  <valuelist type="QVariantList"/>
+ </data>
+ <data>
+  <variable>value-TaskWindow.Categories</variable>
+  <valuelist type="QVariantList">
+   <value type="QString">Task.Category.QmlAnalysis</value>
+   <value type="QString">AssetExporter.Export</value>
+   <value type="QString">AssetImporter.Import</value>
+   <value type="QString">AssetExporter.Export</value>
+   <value type="QString">AssetImporter.Import</value>
+   <value type="QString">AssetExporter.Export</value>
+   <value type="QString">AssetImporter.Import</value>
+   <value type="QString">AssetExporter.Export</value>
+   <value type="QString">AssetImporter.Import</value>
+   <value type="QString">AssetExporter.Export</value>
+   <value type="QString">AssetImporter.Import</value>
+   <value type="QString">AssetExporter.Export</value>
+   <value type="QString">AssetImporter.Import</value>
+   <value type="QString">AssetExporter.Export</value>
+   <value type="QString">AssetImporter.Import</value>
+   <value type="QString">AssetExporter.Export</value>
+   <value type="QString">AssetImporter.Import</value>
+   <value type="QString">AssetExporter.Export</value>
+   <value type="QString">AssetImporter.Import</value>
+   <value type="QString">AssetExporter.Export</value>
+   <value type="QString">AssetImporter.Import</value>
+  </valuelist>
+ </data>
+ <data>
+  <variable>value-TaskWindow.IncludeWarnings</variable>
+  <value type="bool">true</value>
+ </data>
+ <data>
+  <variable>valueKeys</variable>
+  <valuelist type="QVariantList">
+   <value type="QString">ActiveMode</value>
+   <value type="QString">Breakpoints</value>
+   <value type="QString">ProjectTree.ExpandData</value>
+   <value type="QString">TaskWindow.Categories</value>
+   <value type="QString">TaskWindow.IncludeWarnings</value>
+  </valuelist>
+ </data>
+</qtcreator>

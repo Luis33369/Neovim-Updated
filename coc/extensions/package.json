@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "coc-python": ">=1.2.13",
+    "coc-sh": ">=0.7.0",
+    "coc-html": ">=1.8.0",
+    "coc-css": ">=2.0.0",
+    "coc-tsserver": ">=2.1.0",
+    "coc-html-css-support": ">=0.4.0",
+    "coc-ccls": ">=0.0.5",
+    "coc-eslint": ">=1.6.0",
+    "coc-prettier": ">=9.3.1",
+    "coc-pyright": ">=1.1.284",
+    "coc-emmet": ">=1.1.6",
+    "coc-htmldjango": ">=0.12.5",
+    "coc-clangd": ">=0.28.0"
+  }
+}

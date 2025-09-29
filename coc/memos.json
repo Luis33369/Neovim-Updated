@@ -1,0 +1,4253 @@
+{
+  "coc-python|global": {
+    "INTERPRETERS_CACHE_v3_CondaEnvFileService": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/envs/simple-django-login-and-register/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.18-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 18,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.18-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3/envs/simple-django-login-and-register",
+        "fileHash": "4dc111eac08120ba2da33e01e97cdd6d916df198355e0aa06685a4ad1d157dd74943387db7a998f571a8c2e01251ff470f3ab24bc829c2cc1e6ad161e204a6a8",
+        "companyDisplayName": "Anaconda, Inc.",
+        "type": "Conda",
+        "envPath": "/Users/luisdario/anaconda3/envs/simple-django-login-and-register",
+        "envName": "simple-django-login-and-register"
+      }
+    ],
+    "INTERPRETERS_CACHE_v3_CondaEnvService": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+        "companyDisplayName": "Anaconda, Inc.",
+        "type": "Conda",
+        "envPath": "/Users/luisdario/anaconda3",
+        "envName": "base"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/envs/simple-django-login-and-register/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.18-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 18,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.18-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3/envs/simple-django-login-and-register",
+        "fileHash": "4dc111eac08120ba2da33e01e97cdd6d916df198355e0aa06685a4ad1d157dd74943387db7a998f571a8c2e01251ff470f3ab24bc829c2cc1e6ad161e204a6a8",
+        "companyDisplayName": "Anaconda, Inc.",
+        "type": "Conda",
+        "envPath": "/Users/luisdario/anaconda3/envs/simple-django-login-and-register"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+        "companyDisplayName": "Anaconda, Inc.",
+        "type": "Conda",
+        "envPath": "/Users/luisdario/anaconda3",
+        "envName": "base"
+      }
+    ],
+    "INTERPRETERS_CACHE_v3_VirtualEnvService": [],
+    "/opt/homebrew/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/opt/homebrew/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.10.9-final",
+          "major": 3,
+          "minor": 10,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.10.9-final"
+        },
+        "sysPrefix": "/opt/homebrew/opt/python@3.10/Frameworks/Python.framework/Versions/3.10",
+        "fileHash": "e657248b8031b5cac9c86513f50cfa09a65cd328e549361bb569cc38ce0e17ea6d407d083d67dd043d8ba7b3e470fa9cf76b584f0a5a8df7d10160db5894aad8"
+      },
+      "expiry": 1674609655319
+    },
+    "/opt/homebrew/bin/python3.10.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/opt/homebrew/bin/python3.10",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.10.9-final",
+          "major": 3,
+          "minor": 10,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.10.9-final"
+        },
+        "sysPrefix": "/opt/homebrew/opt/python@3.10/Frameworks/Python.framework/Versions/3.10",
+        "fileHash": "3b8a29c8173387446466c8586942e0281af331a008651a09860831823a403d61f6aac4c463f6b86bd643eff1f5bcf60d3dce8a118b3060ec55fab3f2bfb0347d"
+      },
+      "expiry": 1674609655324
+    },
+    "/usr/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2"
+      },
+      "expiry": 1674609655332
+    },
+    "/usr/bin/python2.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/bin/python2",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2"
+      },
+      "expiry": 1674609655330
+    },
+    "/usr/bin/python2.7.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/bin/python2.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2"
+      },
+      "expiry": 1674609655331
+    },
+    "/opt/homebrew/opt/python@3.10/bin/python3.10.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/opt/homebrew/opt/python@3.10/bin/python3.10",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.10.9-final",
+          "major": 3,
+          "minor": 10,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.10.9-final"
+        },
+        "sysPrefix": "/opt/homebrew/opt/python@3.10/Frameworks/Python.framework/Versions/3.10",
+        "fileHash": "c709c0ab94c9391ef7a9f09249ce21bd4461772f9a5f90965f847ae3722523acd64590977bb2eb824f236e8b3540ad0d793699dd2a5ad4a6ab470162536e6951"
+      },
+      "expiry": 1674609655328
+    },
+    "/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2"
+      },
+      "expiry": 1674609655383
+    },
+    "INTERPRETERS_CACHE_v3_CurrentPathService": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "6d817e60551b2ecf5b76514f7522e43fb5d97a529a519acc4372cc04780a76c2870fe54cbe6a398ed775aa6ae33962940cd40d80daf9cf968ffd0911597c8c8a",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+        "type": "Unknown"
+      }
+    ],
+    "/opt/homebrew/opt/python@3.10/bin/python3.10.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "c709c0ab94c9391ef7a9f09249ce21bd4461772f9a5f90965f847ae3722523acd64590977bb2eb824f236e8b3540ad0d793699dd2a5ad4a6ab470162536e6951",
+        "info": {
+          "architecture": 3,
+          "path": "/opt/homebrew/opt/python@3.10/bin/python3.10",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.10.9-final",
+            "major": 3,
+            "minor": 10,
+            "patch": 9,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.10.9-final"
+          },
+          "sysPrefix": "/opt/homebrew/opt/python@3.10/Frameworks/Python.framework/Versions/3.10",
+          "fileHash": "c709c0ab94c9391ef7a9f09249ce21bd4461772f9a5f90965f847ae3722523acd64590977bb2eb824f236e8b3540ad0d793699dd2a5ad4a6ab470162536e6951",
+          "type": "Unknown",
+          "displayName": "Python 3.10.9 64-bit"
+        }
+      },
+      "expiry": 1674609655463
+    },
+    "/opt/homebrew/opt/python@3.10/bin/python3.10.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.10.9 64-bit",
+        "hash": "c709c0ab94c9391ef7a9f09249ce21bd4461772f9a5f90965f847ae3722523acd64590977bb2eb824f236e8b3540ad0d793699dd2a5ad4a6ab470162536e6951-8cb205f6e547c9d7d5e287a9cd74a558"
+      },
+      "expiry": 1674609655408
+    },
+    "/usr/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.6-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 6,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.6-final"
+        },
+        "sysPrefix": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9",
+        "fileHash": "4d088b30f374bc767af48b4a6f97a1a25f7ada5d3b7ad2c50e1e9e7bfa7eca89fed5b8290c63845d0299b00ee3a2161aa92af35fb4cafada3d5cb0f83492a90d"
+      },
+      "expiry": 1705038130346
+    },
+    "INTERPRETERS_CACHE_v3_KnownPathsService": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "6d817e60551b2ecf5b76514f7522e43fb5d97a529a519acc4372cc04780a76c2870fe54cbe6a398ed775aa6ae33962940cd40d80daf9cf968ffd0911597c8c8a",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python3.1",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "3117404fd0800ebd8d5019280295df8733a9e46c48d6ce0575c1d4aca637751df00374c7a1465fbbd6c6e0e70e5095cd24d1d3ff7755ebddc8386e01dc429a52",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "a13671883e769c64543b731014e3ac01d80a5e846e5f22db00a0aac0c465deb2e569dbe707c3987e0524302ef6a73ae3f617a260a71c4ab01145ae7d2f480a4d",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+        "fileHash": "89fcfeeafe6fd8877f278653b88a5da8378bbc0c33576fe55a5ca7247c5a939dad0ffb0421cbb19c982ef66c0ef10bfa5d9eec0c1eb1dd0b22b1e3a966aca3fb",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+        "fileHash": "aeeceeb25cdc39a42ca9dd19f0b9d1f64ed8fd1edb72cb73d293d9c6eade9ddd28d1957860f3e42d2d3574c4e77f7ff64abc2d84230f0ea6589231e2c16af3b2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+        "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+        "fileHash": "0861587b1636d7f1138cdbeef6fad665017d85f78893177adfc23cdffc1b6cba989cf962075258dc574825145cd4e9f5244ddb3e43596bf728ea763567cee7e0",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.6-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 6,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.6-final"
+        },
+        "sysPrefix": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9",
+        "fileHash": "4d088b30f374bc767af48b4a6f97a1a25f7ada5d3b7ad2c50e1e9e7bfa7eca89fed5b8290c63845d0299b00ee3a2161aa92af35fb4cafada3d5cb0f83492a90d",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+        "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+        "fileHash": "0861587b1636d7f1138cdbeef6fad665017d85f78893177adfc23cdffc1b6cba989cf962075258dc574825145cd4e9f5244ddb3e43596bf728ea763567cee7e0",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.6-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 6,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.6-final"
+        },
+        "sysPrefix": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9",
+        "fileHash": "4d088b30f374bc767af48b4a6f97a1a25f7ada5d3b7ad2c50e1e9e7bfa7eca89fed5b8290c63845d0299b00ee3a2161aa92af35fb4cafada3d5cb0f83492a90d",
+        "type": "Unknown"
+      }
+    ],
+    "PipEnvInformation": [],
+    "/usr/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 2.7.16 64-bit",
+        "hash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2-f5b651b9c4b75532b11ae83303c43d14"
+      },
+      "expiry": 1674609655372
+    },
+    "/usr/bin/python3.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.9.6 64-bit",
+        "hash": "4d088b30f374bc767af48b4a6f97a1a25f7ada5d3b7ad2c50e1e9e7bfa7eca89fed5b8290c63845d0299b00ee3a2161aa92af35fb4cafada3d5cb0f83492a90d-74fc1ceddac231cccabf25af92986163"
+      },
+      "expiry": 1705038130559
+    },
+    "/opt/homebrew/bin/python3.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.10.9 64-bit",
+        "hash": "e657248b8031b5cac9c86513f50cfa09a65cd328e549361bb569cc38ce0e17ea6d407d083d67dd043d8ba7b3e470fa9cf76b584f0a5a8df7d10160db5894aad8-3bfd150ffa5f351fa3b8eedaee110fb4"
+      },
+      "expiry": 1674609655370
+    },
+    "/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 2.7.16 64-bit",
+        "hash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2-a9fb100b1ab04c53a774363838d4885e"
+      },
+      "expiry": 1674609655464
+    },
+    "/usr/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "info": {
+          "architecture": 3,
+          "path": "/usr/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "2.7.16-final",
+            "major": 2,
+            "minor": 7,
+            "patch": 16,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "2.7.16-final"
+          },
+          "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+          "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+          "type": "Unknown",
+          "displayName": "Python 2.7.16 64-bit"
+        }
+      },
+      "expiry": 1674609655391
+    },
+    "/usr/bin/python3.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "4d088b30f374bc767af48b4a6f97a1a25f7ada5d3b7ad2c50e1e9e7bfa7eca89fed5b8290c63845d0299b00ee3a2161aa92af35fb4cafada3d5cb0f83492a90d",
+        "info": {
+          "architecture": 3,
+          "path": "/usr/bin/python3",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.9.6-final",
+            "major": 3,
+            "minor": 9,
+            "patch": 6,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.9.6-final"
+          },
+          "sysPrefix": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9",
+          "fileHash": "4d088b30f374bc767af48b4a6f97a1a25f7ada5d3b7ad2c50e1e9e7bfa7eca89fed5b8290c63845d0299b00ee3a2161aa92af35fb4cafada3d5cb0f83492a90d",
+          "type": "Unknown",
+          "displayName": "Python 3.9.6 64-bit"
+        }
+      },
+      "expiry": 1705038130613
+    },
+    "/opt/homebrew/bin/python3.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "e657248b8031b5cac9c86513f50cfa09a65cd328e549361bb569cc38ce0e17ea6d407d083d67dd043d8ba7b3e470fa9cf76b584f0a5a8df7d10160db5894aad8",
+        "info": {
+          "architecture": 3,
+          "path": "/opt/homebrew/bin/python3",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.10.9-final",
+            "major": 3,
+            "minor": 10,
+            "patch": 9,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.10.9-final"
+          },
+          "sysPrefix": "/opt/homebrew/opt/python@3.10/Frameworks/Python.framework/Versions/3.10",
+          "fileHash": "e657248b8031b5cac9c86513f50cfa09a65cd328e549361bb569cc38ce0e17ea6d407d083d67dd043d8ba7b3e470fa9cf76b584f0a5a8df7d10160db5894aad8",
+          "type": "Unknown",
+          "displayName": "Python 3.10.9 64-bit"
+        }
+      },
+      "expiry": 1674609655386
+    },
+    "/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "info": {
+          "architecture": 3,
+          "path": "/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "2.7.16-final",
+            "major": 2,
+            "minor": 7,
+            "patch": 16,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "2.7.16-final"
+          },
+          "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+          "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+          "type": "Unknown",
+          "displayName": "Python 2.7.16 64-bit"
+        }
+      },
+      "expiry": 1674609655469
+    },
+    "ProposeLSBanner": false,
+    "/usr/local/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+        "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7"
+      },
+      "expiry": 1705038130391
+    },
+    "/usr/local/bin/python3.11.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+        "fileHash": "0861587b1636d7f1138cdbeef6fad665017d85f78893177adfc23cdffc1b6cba989cf962075258dc574825145cd4e9f5244ddb3e43596bf728ea763567cee7e0"
+      },
+      "expiry": 1705038130389
+    },
+    "preferredGlobalPyInterpreter": {
+      "architecture": 3,
+      "path": "/Users/luisdario/anaconda3/bin/python",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.5-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.5-final"
+      },
+      "sysPrefix": "/Users/luisdario/anaconda3",
+      "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+      "companyDisplayName": "Anaconda, Inc.",
+      "type": "Conda",
+      "envPath": "/Users/luisdario/anaconda3",
+      "envName": "base",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.5 64-bit ('base': conda)"
+    },
+    "InterpreterAutoSeletionRule-system": {
+      "architecture": 3,
+      "path": "/Users/luisdario/anaconda3/bin/python",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.5-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.5-final"
+      },
+      "sysPrefix": "/Users/luisdario/anaconda3",
+      "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+      "companyDisplayName": "Anaconda, Inc.",
+      "type": "Conda",
+      "envPath": "/Users/luisdario/anaconda3",
+      "envName": "base",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.5 64-bit ('base': conda)"
+    },
+    "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+        "fileHash": "89fcfeeafe6fd8877f278653b88a5da8378bbc0c33576fe55a5ca7247c5a939dad0ffb0421cbb19c982ef66c0ef10bfa5d9eec0c1eb1dd0b22b1e3a966aca3fb"
+      },
+      "expiry": 1705038130406
+    },
+    "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3.11.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+        "fileHash": "aeeceeb25cdc39a42ca9dd19f0b9d1f64ed8fd1edb72cb73d293d9c6eade9ddd28d1957860f3e42d2d3574c4e77f7ff64abc2d84230f0ea6589231e2c16af3b2"
+      },
+      "expiry": 1705038130393
+    },
+    "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.1 64-bit",
+        "hash": "89fcfeeafe6fd8877f278653b88a5da8378bbc0c33576fe55a5ca7247c5a939dad0ffb0421cbb19c982ef66c0ef10bfa5d9eec0c1eb1dd0b22b1e3a966aca3fb-6d51a7cd8fa58f639f5edbe1c4b2acce"
+      },
+      "expiry": 1705038130551
+    },
+    "/usr/local/bin/python3.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.1 64-bit",
+        "hash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7-dbbe6f4a4ff4c4dbd3b4c41122ab541e"
+      },
+      "expiry": 1705038130555
+    },
+    "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "89fcfeeafe6fd8877f278653b88a5da8378bbc0c33576fe55a5ca7247c5a939dad0ffb0421cbb19c982ef66c0ef10bfa5d9eec0c1eb1dd0b22b1e3a966aca3fb",
+        "info": {
+          "architecture": 3,
+          "path": "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.11.1-final",
+            "major": 3,
+            "minor": 11,
+            "patch": 1,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.11.1-final"
+          },
+          "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+          "fileHash": "89fcfeeafe6fd8877f278653b88a5da8378bbc0c33576fe55a5ca7247c5a939dad0ffb0421cbb19c982ef66c0ef10bfa5d9eec0c1eb1dd0b22b1e3a966aca3fb",
+          "type": "Unknown",
+          "displayName": "Python 3.11.1 64-bit"
+        }
+      },
+      "expiry": 1705038130589
+    },
+    "/usr/local/bin/python3.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+        "info": {
+          "architecture": 3,
+          "path": "/usr/local/bin/python3",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.11.1-final",
+            "major": 3,
+            "minor": 11,
+            "patch": 1,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.11.1-final"
+          },
+          "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+          "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+          "type": "Unknown",
+          "displayName": "Python 3.11.1 64-bit"
+        }
+      },
+      "expiry": 1705038130601
+    },
+    "InterpreterAutoSeletionRule-cachedInterpreters": {
+      "architecture": 3,
+      "path": "/Users/luisdario/anaconda3/bin/python",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.5-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.5-final"
+      },
+      "sysPrefix": "/Users/luisdario/anaconda3",
+      "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+      "companyDisplayName": "Anaconda, Inc.",
+      "type": "Conda",
+      "envPath": "/Users/luisdario/anaconda3",
+      "envName": "base",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.5 64-bit ('base': conda)"
+    },
+    "InterpreterAutoSeletionRule-currentPath": {
+      "architecture": 3,
+      "path": "/Users/luisdario/anaconda3/bin/python",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.5-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.5-final"
+      },
+      "sysPrefix": "/Users/luisdario/anaconda3",
+      "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+      "type": "Unknown"
+    },
+    "pylint_DisableLinterInstallPrompt": true,
+    "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3.11.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv",
+        "fileHash": "858a798c4297760f3e20b896e47e94bec50cac1b0b04a4af057fd9fd46f62585d538e9d93d0223e12b5fc690ab62202d99b05c3f9d8b6ac94b98ac2e794390d3"
+      },
+      "expiry": 1683312178530
+    },
+    "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv",
+        "fileHash": "7d91dcf0abd3fa616a50e6524588c9b2202da5b94a7ceae8de32996a5fa26d3f7b1ca7f31bdbe6fcdd65be3e6b84796e7d5b98ef6cea2f11905edd4ce78f5ee6"
+      },
+      "expiry": 1683312178532
+    },
+    "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv",
+        "fileHash": "72393584151b45b80a20dd3e7c6c26026327c88da3eb3e17302431ef31c72192e6abc38be0598310896c22ca003f00048af073b936f4fc7c4f64b8f0577c98ca"
+      },
+      "expiry": 1683312178534
+    },
+    "InterpreterAutoSeletionRule-workspaceEnvs": {
+      "architecture": 3,
+      "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3.11",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+      "fileHash": "445010595b8f159a0318d31b7693129beb8252ae1a67c768384d32c2336b398d54aea7c2bf95e682dccf785d4f2e47abd2f18c61c3bf041300a2e50771e86133",
+      "envName": "env",
+      "type": "Venv"
+    },
+    "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.1 64-bit ('myenv': venv)",
+        "hash": "72393584151b45b80a20dd3e7c6c26026327c88da3eb3e17302431ef31c72192e6abc38be0598310896c22ca003f00048af073b936f4fc7c4f64b8f0577c98ca-573bb9183c1d8fe808bb85e86c4ccbaa"
+      },
+      "expiry": 1683312178636
+    },
+    "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3.11.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "858a798c4297760f3e20b896e47e94bec50cac1b0b04a4af057fd9fd46f62585d538e9d93d0223e12b5fc690ab62202d99b05c3f9d8b6ac94b98ac2e794390d3"
+      },
+      "expiry": 1683312178650
+    },
+    "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "72393584151b45b80a20dd3e7c6c26026327c88da3eb3e17302431ef31c72192e6abc38be0598310896c22ca003f00048af073b936f4fc7c4f64b8f0577c98ca",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.11.1-final",
+            "major": 3,
+            "minor": 11,
+            "patch": 1,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.11.1-final"
+          },
+          "sysPrefix": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv",
+          "fileHash": "72393584151b45b80a20dd3e7c6c26026327c88da3eb3e17302431ef31c72192e6abc38be0598310896c22ca003f00048af073b936f4fc7c4f64b8f0577c98ca",
+          "envName": "myenv",
+          "type": "Venv",
+          "displayName": "Python 3.11.1 64-bit ('myenv': venv)"
+        }
+      },
+      "expiry": 1683312178678
+    },
+    "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3.11.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.1 64-bit ('myenv': venv)",
+        "hash": "858a798c4297760f3e20b896e47e94bec50cac1b0b04a4af057fd9fd46f62585d538e9d93d0223e12b5fc690ab62202d99b05c3f9d8b6ac94b98ac2e794390d3-108f6d225d97bf703a5a3bfa3b400f9b"
+      },
+      "expiry": 1683312178721
+    },
+    "/Users/luisdario/anaconda3/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc"
+      },
+      "expiry": 1705038130077
+    },
+    "CONDA_ENVIRONMENTS": {
+      "data": [
+        {
+          "name": "base",
+          "path": "/Users/luisdario/anaconda3"
+        },
+        {
+          "name": "simple-django-login-and-r",
+          "path": "egister     /Users/luisdario/anaconda3/envs/simple-django-login-and-register"
+        }
+      ]
+    },
+    "/Users/luisdario/anaconda3/bin/python3.11.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "a13671883e769c64543b731014e3ac01d80a5e846e5f22db00a0aac0c465deb2e569dbe707c3987e0524302ef6a73ae3f617a260a71c4ab01145ae7d2f480a4d"
+      },
+      "expiry": 1705038130067
+    },
+    "/Users/luisdario/anaconda3/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "6d817e60551b2ecf5b76514f7522e43fb5d97a529a519acc4372cc04780a76c2870fe54cbe6a398ed775aa6ae33962940cd40d80daf9cf968ffd0911597c8c8a"
+      },
+      "expiry": 1705038130072
+    },
+    "/Users/luisdario/anaconda3/bin/python3.1.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/bin/python3.1",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3",
+        "fileHash": "3117404fd0800ebd8d5019280295df8733a9e46c48d6ce0575c1d4aca637751df00374c7a1465fbbd6c6e0e70e5095cd24d1d3ff7755ebddc8386e01dc429a52"
+      },
+      "expiry": 1705038130122
+    },
+    "/Users/luisdario/anaconda3/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/luisdario/anaconda3/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.11.5-final",
+            "major": 3,
+            "minor": 11,
+            "patch": 5,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.11.5-final"
+          },
+          "sysPrefix": "/Users/luisdario/anaconda3",
+          "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+          "companyDisplayName": "Anaconda, Inc.",
+          "type": "Conda",
+          "envPath": "/Users/luisdario/anaconda3",
+          "envName": "base",
+          "cachedEntry": true,
+          "displayName": "Python 3.11.5 64-bit ('base': conda)",
+          "__store": true
+        }
+      },
+      "expiry": 1705038130417
+    },
+    "/Users/luisdario/anaconda3/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.5 64-bit ('anaconda3': virtualenv)",
+        "hash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc-48f76487f62a0cd9a06705edcc2e6610"
+      },
+      "expiry": 1705038130437
+    },
+    "/Users/luisdario/Desktop/Login and Registration Django/.venv/bin/python3.11.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Login and Registration Django/.venv/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Login and Registration Django/.venv",
+        "fileHash": "594d77c1afbb986f81411962016a3354232fbbc5b74f460506f2d3fbee9be4415f263850f60a6b9cf8d79ec0c95bffb42d80882e2a7ec320ee67039c844e6a1f"
+      },
+      "expiry": 1699670513934
+    },
+    "/Users/luisdario/Desktop/Login and Registration Django/.venv/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Login and Registration Django/.venv/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Login and Registration Django/.venv",
+        "fileHash": "d651e2f190bc6650b3af730508b3d02528ef1c81fd6da534ae16b4965212d2cb86a8916306217dd4c07fbc949095aaa992d00165c3917113f93fc900492dff19"
+      },
+      "expiry": 1699670513936
+    },
+    "/Users/luisdario/Desktop/Login and Registration Django/.venv/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Login and Registration Django/.venv/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Login and Registration Django/.venv",
+        "fileHash": "ac27793ed51353eacf48c7a186a0ba4fc9069bc1245041c882e554e7366cb2302144114a05da7bc41f147c00fcec1be966e52f8ee4ea3b62e6da3167d6ff59a4"
+      },
+      "expiry": 1699670513939
+    },
+    "/Users/luisdario/Desktop/Login and Registration Django/.venv/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.1 64-bit",
+        "hash": "ac27793ed51353eacf48c7a186a0ba4fc9069bc1245041c882e554e7366cb2302144114a05da7bc41f147c00fcec1be966e52f8ee4ea3b62e6da3167d6ff59a4-e296094aa03fcef58820484fd830acc9"
+      },
+      "expiry": 1699670514036
+    },
+    "/Users/luisdario/Desktop/Login and Registration Django/.venv/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "ac27793ed51353eacf48c7a186a0ba4fc9069bc1245041c882e554e7366cb2302144114a05da7bc41f147c00fcec1be966e52f8ee4ea3b62e6da3167d6ff59a4",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/luisdario/Desktop/Login and Registration Django/.venv/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.11.1-final",
+            "major": 3,
+            "minor": 11,
+            "patch": 1,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.11.1-final"
+          },
+          "sysPrefix": "/Users/luisdario/Desktop/Login and Registration Django/.venv",
+          "fileHash": "ac27793ed51353eacf48c7a186a0ba4fc9069bc1245041c882e554e7366cb2302144114a05da7bc41f147c00fcec1be966e52f8ee4ea3b62e6da3167d6ff59a4",
+          "type": "Unknown",
+          "displayName": "Python 3.11.1 64-bit"
+        }
+      },
+      "expiry": 1699670514091
+    },
+    "/Users/luisdario/anaconda3/envs/simple-django-login-and-register/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/anaconda3/envs/simple-django-login-and-register/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.18-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 18,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.18-final"
+        },
+        "sysPrefix": "/Users/luisdario/anaconda3/envs/simple-django-login-and-register",
+        "fileHash": "4dc111eac08120ba2da33e01e97cdd6d916df198355e0aa06685a4ad1d157dd74943387db7a998f571a8c2e01251ff470f3ab24bc829c2cc1e6ad161e204a6a8"
+      },
+      "expiry": 1705038130395
+    },
+    "/Users/luisdario/anaconda3/envs/simple-django-login-and-register/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.18 64-bit ('simple-django-login-and-register': conda)",
+        "hash": "4dc111eac08120ba2da33e01e97cdd6d916df198355e0aa06685a4ad1d157dd74943387db7a998f571a8c2e01251ff470f3ab24bc829c2cc1e6ad161e204a6a8-4e67f4370a75232cd603ae74e6c48cff"
+      },
+      "expiry": 1704698218950
+    },
+    "/Users/luisdario/anaconda3/envs/simple-django-login-and-register/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "4dc111eac08120ba2da33e01e97cdd6d916df198355e0aa06685a4ad1d157dd74943387db7a998f571a8c2e01251ff470f3ab24bc829c2cc1e6ad161e204a6a8",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/luisdario/anaconda3/envs/simple-django-login-and-register/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.18-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 18,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.18-final"
+          },
+          "sysPrefix": "/Users/luisdario/anaconda3/envs/simple-django-login-and-register",
+          "fileHash": "4dc111eac08120ba2da33e01e97cdd6d916df198355e0aa06685a4ad1d157dd74943387db7a998f571a8c2e01251ff470f3ab24bc829c2cc1e6ad161e204a6a8",
+          "companyDisplayName": "Anaconda, Inc.",
+          "type": "Conda",
+          "envPath": "/Users/luisdario/anaconda3/envs/simple-django-login-and-register",
+          "envName": "simple-django-login-and-register",
+          "displayName": "Python 3.8.18 64-bit ('simple-django-login-and-register': conda)"
+        }
+      },
+      "expiry": 1704698219018
+    },
+    "/Users/luisdario/Desktop/Site Django/venv/bin/python3.11.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+        "fileHash": "6dbcc0c4177500589b1d6840a90c436fc3ee970d7d10fd2959df35b0046a03544d0729a6f93242ab56d2f655a40f290a90173f1e8a837ac718864c9e053d67d5"
+      },
+      "expiry": 1700467406934
+    },
+    "/Users/luisdario/Desktop/Site Django/venv/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+        "fileHash": "d655c954e877585d02dd6697ef0b2ae196d20c92eeafb6d6c5356c50640b2b56472aee376f2f1d6a5bd41d07f79d02e31fecb255e9f119f6a3cedc992a2bdcc8"
+      },
+      "expiry": 1700467406936
+    },
+    "/Users/luisdario/Desktop/Site Django/venv/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+        "fileHash": "34976a3427f7a98dfbe1ff2967c4baaff0966ac78cb059acefb40862ed7898e081a4d94959779df8057d2c78673896d050191d6c96e62fcd74f83919be5a0944"
+      },
+      "expiry": 1700467406938
+    },
+    "/Users/luisdario/Desktop/Site Django/venv/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.1 64-bit ('venv': venv)",
+        "hash": "34976a3427f7a98dfbe1ff2967c4baaff0966ac78cb059acefb40862ed7898e081a4d94959779df8057d2c78673896d050191d6c96e62fcd74f83919be5a0944-8621a42add96b4473581544654d30fae"
+      },
+      "expiry": 1700542284541
+    },
+    "/Users/luisdario/Desktop/Site Django/venv/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "34976a3427f7a98dfbe1ff2967c4baaff0966ac78cb059acefb40862ed7898e081a4d94959779df8057d2c78673896d050191d6c96e62fcd74f83919be5a0944",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.11.1-final",
+            "major": 3,
+            "minor": 11,
+            "patch": 1,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.11.1-final"
+          },
+          "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+          "fileHash": "34976a3427f7a98dfbe1ff2967c4baaff0966ac78cb059acefb40862ed7898e081a4d94959779df8057d2c78673896d050191d6c96e62fcd74f83919be5a0944",
+          "envName": "venv",
+          "type": "Venv",
+          "displayName": "Python 3.11.1 64-bit ('venv': venv)"
+        }
+      },
+      "expiry": 1700542284607
+    },
+    "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3.11.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Practice Django/Login/venv",
+        "fileHash": "6cbb09b8679dc92906319534a3f1069c31f5425bceb306eec5822f75751766f3abe36e44b71fa4e76c3684d72e9ba80c6d47cc8381aa8065e3b083dc6d964235"
+      },
+      "expiry": 1700793631815
+    },
+    "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Practice Django/Login/venv",
+        "fileHash": "ab59fd97b0d562accc6b2a7178947526acd7493eee0fc7c557dfa3833d42735e2964c425b1410c5b3f92257f170c1a8ce47ee4a0de01448328bcf634d40ec1b4"
+      },
+      "expiry": 1700793631797
+    },
+    "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Practice Django/Login/venv",
+        "fileHash": "d7dab6279ea8b2af4cbe85acafdd72f1228a424b43c08fb23d5b26d80cf71091a8ab312e020b7d3acf11265113a3dad8ac3a5cbdf910cfac07cbcbfada4df86b"
+      },
+      "expiry": 1700793631803
+    },
+    "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.5 64-bit ('venv': venv)",
+        "hash": "d7dab6279ea8b2af4cbe85acafdd72f1228a424b43c08fb23d5b26d80cf71091a8ab312e020b7d3acf11265113a3dad8ac3a5cbdf910cfac07cbcbfada4df86b-192e13699e4a4a300808f8a7933582b1"
+      },
+      "expiry": 1700793631965
+    },
+    "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3.11.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "6cbb09b8679dc92906319534a3f1069c31f5425bceb306eec5822f75751766f3abe36e44b71fa4e76c3684d72e9ba80c6d47cc8381aa8065e3b083dc6d964235"
+      },
+      "expiry": 1700793631978
+    },
+    "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "d7dab6279ea8b2af4cbe85acafdd72f1228a424b43c08fb23d5b26d80cf71091a8ab312e020b7d3acf11265113a3dad8ac3a5cbdf910cfac07cbcbfada4df86b",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.11.5-final",
+            "major": 3,
+            "minor": 11,
+            "patch": 5,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.11.5-final"
+          },
+          "sysPrefix": "/Users/luisdario/Desktop/Practice Django/Login/venv",
+          "fileHash": "d7dab6279ea8b2af4cbe85acafdd72f1228a424b43c08fb23d5b26d80cf71091a8ab312e020b7d3acf11265113a3dad8ac3a5cbdf910cfac07cbcbfada4df86b",
+          "envName": "venv",
+          "type": "Venv",
+          "displayName": "Python 3.11.5 64-bit ('venv': venv)"
+        }
+      },
+      "expiry": 1700793632042
+    },
+    "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3.11.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.5 64-bit ('venv': venv)",
+        "hash": "6cbb09b8679dc92906319534a3f1069c31f5425bceb306eec5822f75751766f3abe36e44b71fa4e76c3684d72e9ba80c6d47cc8381aa8065e3b083dc6d964235-8f8020852c8ef3270a3cb8f27f185cfe"
+      },
+      "expiry": 1700793632118
+    },
+    "InterpreterAutoSeletionRule-environment": {
+      "architecture": 3,
+      "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+      "fileHash": "d655c954e877585d02dd6697ef0b2ae196d20c92eeafb6d6c5356c50640b2b56472aee376f2f1d6a5bd41d07f79d02e31fecb255e9f119f6a3cedc992a2bdcc8",
+      "type": "VirtualEnv"
+    },
+    "/Users/luisdario/Desktop/Site Django/venv/bin/python3.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "d655c954e877585d02dd6697ef0b2ae196d20c92eeafb6d6c5356c50640b2b56472aee376f2f1d6a5bd41d07f79d02e31fecb255e9f119f6a3cedc992a2bdcc8"
+      },
+      "expiry": 1700542284345
+    },
+    "/Users/luisdario/Desktop/Site Django/venv/bin/python3.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.1 64-bit ('venv': venv)",
+        "hash": "d655c954e877585d02dd6697ef0b2ae196d20c92eeafb6d6c5356c50640b2b56472aee376f2f1d6a5bd41d07f79d02e31fecb255e9f119f6a3cedc992a2bdcc8-654c60f834d9bd551f1e2b8e5f9c9ea6"
+      },
+      "expiry": 1700542284655
+    },
+    "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3.11.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+        "fileHash": "445010595b8f159a0318d31b7693129beb8252ae1a67c768384d32c2336b398d54aea7c2bf95e682dccf785d4f2e47abd2f18c61c3bf041300a2e50771e86133"
+      },
+      "expiry": 1705092336955
+    },
+    "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+        "fileHash": "d0dc9a8d50e1a1c2a94ed4a1ed1022b5e1bfbf2c89ebe75fc1fef0dad73d2b3615b807fc7b92cf9b5a3083b698a8c4eed6adf2fec55246a8afd35516462418e5"
+      },
+      "expiry": 1705092337037
+    },
+    "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+        "fileHash": "39dc6dd60cda7461ac2de7cc0aec6016f2632f6c843cbb100c761f97b6d80cd97824bfe51324d34d1119cf5f91eec3005bcdccc73945cd862262ba3f44ecc530"
+      },
+      "expiry": 1705092336985
+    },
+    "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.1 64-bit",
+        "hash": "39dc6dd60cda7461ac2de7cc0aec6016f2632f6c843cbb100c761f97b6d80cd97824bfe51324d34d1119cf5f91eec3005bcdccc73945cd862262ba3f44ecc530-42ae42b2c237b2f9bf99ed13012f3285"
+      },
+      "expiry": 1704522822902
+    },
+    "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "39dc6dd60cda7461ac2de7cc0aec6016f2632f6c843cbb100c761f97b6d80cd97824bfe51324d34d1119cf5f91eec3005bcdccc73945cd862262ba3f44ecc530",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.11.1-final",
+            "major": 3,
+            "minor": 11,
+            "patch": 1,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.11.1-final"
+          },
+          "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+          "fileHash": "39dc6dd60cda7461ac2de7cc0aec6016f2632f6c843cbb100c761f97b6d80cd97824bfe51324d34d1119cf5f91eec3005bcdccc73945cd862262ba3f44ecc530",
+          "type": "Unknown",
+          "displayName": "Python 3.11.1 64-bit"
+        }
+      },
+      "expiry": 1704522822977
+    },
+    "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.1 64-bit",
+        "hash": "d0dc9a8d50e1a1c2a94ed4a1ed1022b5e1bfbf2c89ebe75fc1fef0dad73d2b3615b807fc7b92cf9b5a3083b698a8c4eed6adf2fec55246a8afd35516462418e5-6666d1bf89d9562674687716d719ce56"
+      },
+      "expiry": 1705092337082
+    },
+    "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "d0dc9a8d50e1a1c2a94ed4a1ed1022b5e1bfbf2c89ebe75fc1fef0dad73d2b3615b807fc7b92cf9b5a3083b698a8c4eed6adf2fec55246a8afd35516462418e5",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.11.1-final",
+            "major": 3,
+            "minor": 11,
+            "patch": 1,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.11.1-final"
+          },
+          "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+          "fileHash": "d0dc9a8d50e1a1c2a94ed4a1ed1022b5e1bfbf2c89ebe75fc1fef0dad73d2b3615b807fc7b92cf9b5a3083b698a8c4eed6adf2fec55246a8afd35516462418e5",
+          "type": "Unknown",
+          "displayName": "Python 3.11.1 64-bit"
+        }
+      },
+      "expiry": 1705092337142
+    },
+    "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3.11.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "445010595b8f159a0318d31b7693129beb8252ae1a67c768384d32c2336b398d54aea7c2bf95e682dccf785d4f2e47abd2f18c61c3bf041300a2e50771e86133"
+      },
+      "expiry": 1704611363625
+    },
+    "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3.11.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.11.1 64-bit ('env': venv)",
+        "hash": "445010595b8f159a0318d31b7693129beb8252ae1a67c768384d32c2336b398d54aea7c2bf95e682dccf785d4f2e47abd2f18c61c3bf041300a2e50771e86133-2e5859488452907e45eb08ba17374873"
+      },
+      "expiry": 1704611363853
+    }
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:5084da871488dfc1eb517c2ae3f27016": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:5084da871488dfc1eb517c2ae3f27016": [],
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [],
+    "SelectedPythonPath": "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3"
+  },
+  "coc-python|/Users/luisdario/Desktop": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:c40fb0535fff4b42cdc41efb74059eff": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:c40fb0535fff4b42cdc41efb74059eff": [],
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    }
+  },
+  "coc-python|/Users/luisdario": {
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [],
+    "INTERPRETERS_CACHE_v3_PipEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/course": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:87ca92e2145336b03f49069096ad1196": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:87ca92e2145336b03f49069096ad1196": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/course": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/quiz": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:3df190d73a6552dd1ccb8deb4b5f11e1": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:3df190d73a6552dd1ccb8deb4b5f11e1": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/quiz": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/turtle module": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:8ceff1f5346ba85e8761e54fbd9465e4": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:8ceff1f5346ba85e8761e54fbd9465e4": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/turtle module": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/snake game": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:25d79c3e41a466a1b17ce26d5aef8937": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:25d79c3e41a466a1b17ce26d5aef8937": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/snake game": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Pong": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:ab776bf4710e45adf9230733cdf1ceec": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:ab776bf4710e45adf9230733cdf1ceec": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Pong": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Turtle Crossing Game": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:99634d61d7dcda83eba6365902f180ba": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:99634d61d7dcda83eba6365902f180ba": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Turtle Crossing Game": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/CSV with pandas library": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:6172b6aaf42eb15aa6831537767d6be2": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:6172b6aaf42eb15aa6831537767d6be2": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/CSV with pandas library": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/US states game/us-states-game-start": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:6670c2e149e162795150172b5b2d38de": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:6670c2e149e162795150172b5b2d38de": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/US states game/us-states-game-start": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/US states game/gui": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:c2e056584e09b01750adf24c0650cc9c": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:c2e056584e09b01750adf24c0650cc9c": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/US states game/gui": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Pomodoro": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:1efcbaaa79fe96e779e29e6e7b9830c3": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:1efcbaaa79fe96e779e29e6e7b9830c3": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Pomodoro": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Password Manager": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:360d6014e8652ba84f7b322367365c83": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:360d6014e8652ba84f7b322367365c83": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Password Manager": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Errors": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:ee031e1fe079a2856a2b130f6f911345": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:ee031e1fe079a2856a2b130f6f911345": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Errors": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Django/mysite": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:3f0352c129b09ee5e68b62cc7684e361": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:3f0352c129b09ee5e68b62cc7684e361": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Django/mysite": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Alien Invasion": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:4026da8ac9c4e7f3d4f015e1894c1aea": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:4026da8ac9c4e7f3d4f015e1894c1aea": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Alien Invasion": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Django/moviereviews": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:0b05b3089f1c6284768704d9e33c7de6": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:0b05b3089f1c6284768704d9e33c7de6": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Django/moviereviews": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Quiz App Myself": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:02c772b77e67bfa0285057c8e9ce8f30": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:02c772b77e67bfa0285057c8e9ce8f30": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Quiz App Myself": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Quiz App Myself-2": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:d4552621ba6a7588a21056372ea5ed92": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:d4552621ba6a7588a21056372ea5ed92": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Quiz App Myself-2": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Algorithms": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:9a9fec2fb5be3dad646a1122f9265182": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:9a9fec2fb5be3dad646a1122f9265182": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Algorithms": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/FlashCards": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:d2656e78b42d1f321506cfd069f511ae": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:d2656e78b42d1f321506cfd069f511ae": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/FlashCards": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/FlashCards/solution": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:bbcfef04021dcda106967d3fe502c315": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:bbcfef04021dcda106967d3fe502c315": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/FlashCards/solution": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Emails/Birthday Wisher (Day 32) start": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:5c9971d5eeb57d188b241d7594a2ae55": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:5c9971d5eeb57d188b241d7594a2ae55": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Emails/Birthday Wisher (Day 32) start": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/Automatic": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:d9a0218723a8fbed709e96e6cd61cf7e": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:d9a0218723a8fbed709e96e6cd61cf7e": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/Automatic": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Django Course": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:e9a18e9d1da25e55466162baabb363c7": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:e9a18e9d1da25e55466162baabb363c7": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Django Course": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Django/mysite": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:783472822591e6af3749936323551f76": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:783472822591e6af3749936323551f76": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Django/mysite": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Example code of Django's project/bwa-django-final-project": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:6c8e6c8161158bc2b150ea666c84aa4c": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:6c8e6c8161158bc2b150ea666c84aa4c": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Example code of Django's project/bwa-django-final-project": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Restaurant Project/Restaurant": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:2ea99ef355bfc07c56ba4ed36b438884": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:2ea99ef355bfc07c56ba4ed36b438884": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Restaurant Project/Restaurant": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/djangodelights/djangodelights": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:9924d07164be6ff9f113bcc6a5705773": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:9924d07164be6ff9f113bcc6a5705773": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv",
+        "fileHash": "72393584151b45b80a20dd3e7c6c26026327c88da3eb3e17302431ef31c72192e6abc38be0598310896c22ca003f00048af073b936f4fc7c4f64b8f0577c98ca",
+        "envName": "myenv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv",
+        "fileHash": "7d91dcf0abd3fa616a50e6524588c9b2202da5b94a7ceae8de32996a5fa26d3f7b1ca7f31bdbe6fcdd65be3e6b84796e7d5b98ef6cea2f11905edd4ce78f5ee6",
+        "envName": "myenv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv",
+        "fileHash": "858a798c4297760f3e20b896e47e94bec50cac1b0b04a4af057fd9fd46f62585d538e9d93d0223e12b5fc690ab62202d99b05c3f9d8b6ac94b98ac2e794390d3",
+        "envName": "myenv",
+        "type": "Venv"
+      }
+    ],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/djangodelights/djangodelights": {
+      "architecture": 3,
+      "path": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3.11",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv",
+      "fileHash": "858a798c4297760f3e20b896e47e94bec50cac1b0b04a4af057fd9fd46f62585d538e9d93d0223e12b5fc690ab62202d99b05c3f9d8b6ac94b98ac2e794390d3",
+      "envName": "myenv",
+      "type": "Venv"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv",
+        "fileHash": "72393584151b45b80a20dd3e7c6c26026327c88da3eb3e17302431ef31c72192e6abc38be0598310896c22ca003f00048af073b936f4fc7c4f64b8f0577c98ca",
+        "envName": "myenv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv",
+        "fileHash": "7d91dcf0abd3fa616a50e6524588c9b2202da5b94a7ceae8de32996a5fa26d3f7b1ca7f31bdbe6fcdd65be3e6b84796e7d5b98ef6cea2f11905edd4ce78f5ee6",
+        "envName": "myenv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv",
+        "fileHash": "858a798c4297760f3e20b896e47e94bec50cac1b0b04a4af057fd9fd46f62585d538e9d93d0223e12b5fc690ab62202d99b05c3f9d8b6ac94b98ac2e794390d3",
+        "envName": "myenv",
+        "type": "Venv"
+      }
+    ],
+    "SelectedPythonPath": "/Users/luisdario/Desktop/djangodelights/djangodelights/myenv/bin/python3.11"
+  },
+  "coc-python|/Users/luisdario/Desktop/codingChallenge": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:4e01d93e24622c32bf8b0d322ac0b2f3": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:4e01d93e24622c32bf8b0d322ac0b2f3": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/codingChallenge": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Algorithms in Python": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:b94200c7cc6eb94bbe27c2eceb62c4b0": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:b94200c7cc6eb94bbe27c2eceb62c4b0": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Algorithms in Python": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Algorithms in Python/Recursion": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:d3c517c6d24c759e97cbb3a425989f84": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:d3c517c6d24c759e97cbb3a425989f84": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Algorithms in Python/Recursion": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Algorithms in Python/Matrix class": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:645e33b1473158303135325e00890ebe": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:645e33b1473158303135325e00890ebe": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Algorithms in Python/Matrix class": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Algorithms in Python/Stacks": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:ac997a4791938f0bcfa223248e7ac1cc": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:ac997a4791938f0bcfa223248e7ac1cc": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Algorithms in Python/Stacks": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Algorithms in Python/Queues": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:ae5d7bd65f190ab9e16b770146b7efec": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:ae5d7bd65f190ab9e16b770146b7efec": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Algorithms in Python/Queues": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Algorithms in Python/Dictionaries": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:0d973e9bdffa44ae4f795b3f4c7266c3": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:0d973e9bdffa44ae4f795b3f4c7266c3": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Algorithms in Python/Dictionaries": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Algorithms in Python/Trees": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:84e69d752e7b045315f3e3e45f064449": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:84e69d752e7b045315f3e3e45f064449": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Algorithms in Python/Trees": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Algorithms in Python/Graphs": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:3d611b61d60e5d573aaccfa9303bdb96": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:3d611b61d60e5d573aaccfa9303bdb96": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Algorithms in Python/Graphs": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Algorithms in Python/Practice": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:68b3f798e30bbaaa040104005741cca2": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:68b3f798e30bbaaa040104005741cca2": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Algorithms in Python/Practice": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Automate scripts": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:edae2ddeb906fbff6ae5b2f89c83962d": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:edae2ddeb906fbff6ae5b2f89c83962d": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Automate scripts": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/TurtleProject": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:5116ead769e3f9eb6382980440d39add": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:5116ead769e3f9eb6382980440d39add": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/TurtleProject": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/OpenCV": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:10694f1903196181a48fd56361433a40": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:10694f1903196181a48fd56361433a40": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/OpenCV": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/.config/nvim/lua/core/plugin_config": {
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [],
+    "INTERPRETERS_CACHE_v3_PipEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Python Projects/gui": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:2131077a05b73a78f65b792382767c17": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:2131077a05b73a78f65b792382767c17": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Python Projects/gui": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/simple-django-login-and-register": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:97bb9bb6664e82f07afaa8b67f76e206": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:97bb9bb6664e82f07afaa8b67f76e206": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/simple-django-login-and-register": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Library/Frameworks/Python.framework/Versions/3.11",
+      "fileHash": "5162523637152b015f9fce8b136692d8b1653896f3bd5effa5e0b64605cb0fc08001a176a3b42d84eda4ee17a9479145bff4abcbc47d5c7f4b9476e7de1a4fe7",
+      "type": "Unknown",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.1 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Login and Registration/Login_Registration": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:32537c0b5a69d2497756bc09fc3f6600": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:32537c0b5a69d2497756bc09fc3f6600": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Login and Registration/Login_Registration": {
+      "architecture": 3,
+      "path": "/Users/luisdario/anaconda3/bin/python",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.5-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.5-final"
+      },
+      "sysPrefix": "/Users/luisdario/anaconda3",
+      "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+      "companyDisplayName": "Anaconda, Inc.",
+      "type": "Conda",
+      "envPath": "/Users/luisdario/anaconda3",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.5 64-bit (conda)"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Login and Registration Django/Login_Registration": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:d6ae4a7573e93223da56ca7a4de3f72e": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:d6ae4a7573e93223da56ca7a4de3f72e": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Login and Registration Django/Login_Registration": {
+      "architecture": 3,
+      "path": "/Users/luisdario/anaconda3/bin/python",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.5-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.5-final"
+      },
+      "sysPrefix": "/Users/luisdario/anaconda3",
+      "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+      "companyDisplayName": "Anaconda, Inc.",
+      "type": "Conda",
+      "envPath": "/Users/luisdario/anaconda3",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.5 64-bit (conda)"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Poll django/Login": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:94b1bec7d73d19fca3e71d5a09249ca1": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:94b1bec7d73d19fca3e71d5a09249ca1": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Poll django/Login": {
+      "architecture": 3,
+      "path": "/Users/luisdario/anaconda3/bin/python",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.5-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.5-final"
+      },
+      "sysPrefix": "/Users/luisdario/anaconda3",
+      "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+      "companyDisplayName": "Anaconda, Inc.",
+      "type": "Conda",
+      "envPath": "/Users/luisdario/anaconda3",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.5 64-bit (conda)"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Login example to create/simple-django-login-and-register": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:694646d0b2749f4dca4bb721efb0b1cb": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:694646d0b2749f4dca4bb721efb0b1cb": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Login example to create/simple-django-login-and-register": {
+      "architecture": 3,
+      "path": "/Users/luisdario/anaconda3/bin/python",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.5-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.5-final"
+      },
+      "sysPrefix": "/Users/luisdario/anaconda3",
+      "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+      "companyDisplayName": "Anaconda, Inc.",
+      "type": "Conda",
+      "envPath": "/Users/luisdario/anaconda3",
+      "envName": "base",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.5 64-bit ('base': conda)"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Practice Django/Login": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:ce5d49785e597516c1476ad81379a124": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:ce5d49785e597516c1476ad81379a124": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Practice Django/Login/venv",
+        "fileHash": "d7dab6279ea8b2af4cbe85acafdd72f1228a424b43c08fb23d5b26d80cf71091a8ab312e020b7d3acf11265113a3dad8ac3a5cbdf910cfac07cbcbfada4df86b",
+        "envName": "venv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Practice Django/Login/venv",
+        "fileHash": "ab59fd97b0d562accc6b2a7178947526acd7493eee0fc7c557dfa3833d42735e2964c425b1410c5b3f92257f170c1a8ce47ee4a0de01448328bcf634d40ec1b4",
+        "envName": "venv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Practice Django/Login/venv",
+        "fileHash": "6cbb09b8679dc92906319534a3f1069c31f5425bceb306eec5822f75751766f3abe36e44b71fa4e76c3684d72e9ba80c6d47cc8381aa8065e3b083dc6d964235",
+        "envName": "venv",
+        "type": "Venv"
+      }
+    ],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Practice Django/Login": {
+      "architecture": 3,
+      "path": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3.11",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.5-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.5-final"
+      },
+      "sysPrefix": "/Users/luisdario/Desktop/Practice Django/Login/venv",
+      "fileHash": "6cbb09b8679dc92906319534a3f1069c31f5425bceb306eec5822f75751766f3abe36e44b71fa4e76c3684d72e9ba80c6d47cc8381aa8065e3b083dc6d964235",
+      "envName": "venv",
+      "type": "Venv"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Practice Django/Login/venv",
+        "fileHash": "d7dab6279ea8b2af4cbe85acafdd72f1228a424b43c08fb23d5b26d80cf71091a8ab312e020b7d3acf11265113a3dad8ac3a5cbdf910cfac07cbcbfada4df86b",
+        "envName": "venv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Practice Django/Login/venv",
+        "fileHash": "ab59fd97b0d562accc6b2a7178947526acd7493eee0fc7c557dfa3833d42735e2964c425b1410c5b3f92257f170c1a8ce47ee4a0de01448328bcf634d40ec1b4",
+        "envName": "venv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.5-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 5,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.5-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Practice Django/Login/venv",
+        "fileHash": "6cbb09b8679dc92906319534a3f1069c31f5425bceb306eec5822f75751766f3abe36e44b71fa4e76c3684d72e9ba80c6d47cc8381aa8065e3b083dc6d964235",
+        "envName": "venv",
+        "type": "Venv"
+      }
+    ],
+    "SelectedPythonPath": "/Users/luisdario/Desktop/Practice Django/Login/venv/bin/python3.11"
+  },
+  "coc-python|/Users/luisdario/Desktop/Site Django/DjangoSite": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:3f7fb1146c2b71a5e2a6ed3470377d7d": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:3f7fb1146c2b71a5e2a6ed3470377d7d": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Site Django/DjangoSite": {
+      "architecture": 3,
+      "path": "/Users/luisdario/anaconda3/bin/python",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.5-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.5-final"
+      },
+      "sysPrefix": "/Users/luisdario/anaconda3",
+      "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+      "companyDisplayName": "Anaconda, Inc.",
+      "type": "Conda",
+      "envPath": "/Users/luisdario/anaconda3",
+      "envName": "base",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.5 64-bit ('base': conda)"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Practice Django": {
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [],
+    "INTERPRETERS_CACHE_v3_PipEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Site Django": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:c160634e97b8f7293324301451394fe7": [],
+    "SelectedPythonPath": "/Users/luisdario/Desktop/Site Django/venv/bin/python3",
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:c160634e97b8f7293324301451394fe7": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+        "fileHash": "34976a3427f7a98dfbe1ff2967c4baaff0966ac78cb059acefb40862ed7898e081a4d94959779df8057d2c78673896d050191d6c96e62fcd74f83919be5a0944",
+        "envName": "venv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+        "fileHash": "d655c954e877585d02dd6697ef0b2ae196d20c92eeafb6d6c5356c50640b2b56472aee376f2f1d6a5bd41d07f79d02e31fecb255e9f119f6a3cedc992a2bdcc8",
+        "envName": "venv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+        "fileHash": "6dbcc0c4177500589b1d6840a90c436fc3ee970d7d10fd2959df35b0046a03544d0729a6f93242ab56d2f655a40f290a90173f1e8a837ac718864c9e053d67d5",
+        "envName": "venv",
+        "type": "Venv"
+      }
+    ],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Site Django": {
+      "architecture": 3,
+      "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.1-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 1,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.1-final"
+      },
+      "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+      "fileHash": "d655c954e877585d02dd6697ef0b2ae196d20c92eeafb6d6c5356c50640b2b56472aee376f2f1d6a5bd41d07f79d02e31fecb255e9f119f6a3cedc992a2bdcc8",
+      "type": "VirtualEnv"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+        "fileHash": "34976a3427f7a98dfbe1ff2967c4baaff0966ac78cb059acefb40862ed7898e081a4d94959779df8057d2c78673896d050191d6c96e62fcd74f83919be5a0944",
+        "envName": "venv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+        "fileHash": "d655c954e877585d02dd6697ef0b2ae196d20c92eeafb6d6c5356c50640b2b56472aee376f2f1d6a5bd41d07f79d02e31fecb255e9f119f6a3cedc992a2bdcc8",
+        "envName": "venv",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Site Django/venv/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Site Django/venv",
+        "fileHash": "6dbcc0c4177500589b1d6840a90c436fc3ee970d7d10fd2959df35b0046a03544d0729a6f93242ab56d2f655a40f290a90173f1e8a837ac718864c9e053d67d5",
+        "envName": "venv",
+        "type": "Venv"
+      }
+    ]
+  },
+  "coc-python|/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/Site": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:dc81ead4737f39e886b3e6b8c450141d": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:dc81ead4737f39e886b3e6b8c450141d": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/Site": {
+      "architecture": 3,
+      "path": "/Users/luisdario/anaconda3/bin/python",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.11.5-final",
+        "major": 3,
+        "minor": 11,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.11.5-final"
+      },
+      "sysPrefix": "/Users/luisdario/anaconda3",
+      "fileHash": "b6ffabcc365ec1adac94ca48b1122fdbee8bd4c9d31f6085536d8171324a21dd8aee80be8b7c1e93d1586dde1ef8531095a6d1d2db3ad3b4d2b29a6df29276cc",
+      "companyDisplayName": "Anaconda, Inc.",
+      "type": "Conda",
+      "envPath": "/Users/luisdario/anaconda3",
+      "envName": "base",
+      "cachedEntry": true,
+      "displayName": "Python 3.11.5 64-bit ('base': conda)"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:c60b960e5dac338c9bc749ae8bbbfd81": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:c60b960e5dac338c9bc749ae8bbbfd81": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+        "fileHash": "d0dc9a8d50e1a1c2a94ed4a1ed1022b5e1bfbf2c89ebe75fc1fef0dad73d2b3615b807fc7b92cf9b5a3083b698a8c4eed6adf2fec55246a8afd35516462418e5",
+        "envName": "env",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+        "fileHash": "39dc6dd60cda7461ac2de7cc0aec6016f2632f6c843cbb100c761f97b6d80cd97824bfe51324d34d1119cf5f91eec3005bcdccc73945cd862262ba3f44ecc530",
+        "envName": "env",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+        "fileHash": "445010595b8f159a0318d31b7693129beb8252ae1a67c768384d32c2336b398d54aea7c2bf95e682dccf785d4f2e47abd2f18c61c3bf041300a2e50771e86133",
+        "envName": "env",
+        "type": "Venv"
+      }
+    ],
+    "SelectedPythonPath": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3.11",
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+        "fileHash": "d0dc9a8d50e1a1c2a94ed4a1ed1022b5e1bfbf2c89ebe75fc1fef0dad73d2b3615b807fc7b92cf9b5a3083b698a8c4eed6adf2fec55246a8afd35516462418e5",
+        "envName": "env",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+        "fileHash": "39dc6dd60cda7461ac2de7cc0aec6016f2632f6c843cbb100c761f97b6d80cd97824bfe51324d34d1119cf5f91eec3005bcdccc73945cd862262ba3f44ecc530",
+        "envName": "env",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env/bin/python3.11",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.11.1-final",
+          "major": 3,
+          "minor": 11,
+          "patch": 1,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.11.1-final"
+        },
+        "sysPrefix": "/Users/luisdario/Desktop/Django Projects/Traversy Django Course 7 Hour/env",
+        "fileHash": "445010595b8f159a0318d31b7693129beb8252ae1a67c768384d32c2336b398d54aea7c2bf95e682dccf785d4f2e47abd2f18c61c3bf041300a2e50771e86133",
+        "envName": "env",
+        "type": "Venv"
+      }
+    ]
+  }
+}
